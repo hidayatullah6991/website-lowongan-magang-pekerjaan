@@ -66,7 +66,7 @@ Simpan screenshot tampilan website ke folder `screenshots/`, lalu tambahkan gamb
 ```
 
 ## Video Tutorial
-- Tautan video: **[Tempel tautan Google Drive / YouTube Unlisted di sini]**
+- Tautan video: https://drive.google.com/file/d/1XubUGCreQCtU0HWKah135VjhZpF8oMBY/view?usp=sharing
 
 ## Rencana Penjelasan Video (±30 menit)
 1. Perkenalan, identitas, dan tujuan website (2 menit).
